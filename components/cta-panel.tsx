@@ -1,0 +1,5 @@
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
+export function CtaPanel({compact=false}:{compact?:boolean}) {
+  return <section className="container-shell py-10 md:py-14"><div className={`relative overflow-hidden rounded-[28px] bg-[#DCEAE4] ${compact?"px-7 py-12":"px-8 py-16 md:px-16 md:py-20"}`}><div className="absolute -right-24 -top-40 h-[430px] w-[430px] rounded-full border border-[#9BBEB2]/40"/><div className="absolute -right-4 -top-24 h-[300px] w-[300px] rounded-full border border-[#9BBEB2]/40"/><div className="relative grid gap-9 md:grid-cols-[1fr_auto] md:items-end"><div><p className="text-[10px] font-extrabold uppercase tracking-[.2em] text-teal">Your next chapter starts here</p><h2 className="mt-5 max-w-3xl text-4xl font-semibold leading-[1.02] tracking-[-.06em] text-deep sm:text-5xl lg:text-6xl">Let&apos;s move your business forward.</h2><p className="mt-5 max-w-xl text-sm leading-7 text-[#55706C]">Tell us where you want to go. We&apos;ll help you work out what it takes to get there.</p></div><Link href="/contact" className="btn-primary w-fit">Start a conversation <ArrowUpRight size={17}/></Link></div></div></section>;
+}

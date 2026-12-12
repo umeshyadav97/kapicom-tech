@@ -1,0 +1,58 @@
+import Link from "next/link";
+import Image from "next/image";
+import { ArrowUpRight } from "lucide-react";
+
+export function SiteFooter() {
+  return (
+    <footer className="bg-[#082B2E] text-white">
+      <div className="container-shell grid gap-12 py-16 md:grid-cols-[1.3fr_.7fr_.7fr]">
+        <div>
+          <Link
+            href="/"
+            aria-label="KAPICOM Digital Partners home"
+            className="inline-flex w-[220px]"
+          >
+            <Image
+              src="/kapicom-logo-white.png"
+              alt="KAPICOM Digital Partners"
+              width={2172}
+              height={724}
+              className="h-auto w-full"
+            />
+          </Link>
+          <p className="mt-5 max-w-sm text-sm leading-7 text-white/60">
+            A connected digital partner to build, manage and grow what&apos;s next for your
+            business.
+          </p>
+        </div>
+        <div>
+          <p className="text-[10px] font-extrabold uppercase tracking-[.2em] text-mint">Explore</p>
+          <div className="mt-5 flex flex-col gap-3 text-sm text-white/70">
+            <Link href="/services">Capabilities</Link>
+            <Link href="/work">Solutions & work</Link>
+            <Link href="/about">About us</Link>
+            <Link href="/insights">Insights</Link>
+          </div>
+        </div>
+        <div>
+          <p className="text-[10px] font-extrabold uppercase tracking-[.2em] text-mint">
+            Start a conversation
+          </p>
+          <a
+            href="mailto:hello@kapicom.com"
+            className="mt-5 inline-flex items-center gap-2 text-sm text-white/80 hover:text-mint"
+          >
+            hello@kapicom.com <ArrowUpRight size={14} />
+          </a>
+          <p className="mt-3 text-xs text-white/45">Working with businesses worldwide.</p>
+        </div>
+      </div>
+      <div className="border-t border-white/10">
+        <div className="container-shell flex flex-col justify-between gap-3 py-5 text-[11px] text-white/45 sm:flex-row">
+          <span>© {new Date().getFullYear()} KAPICOM Digital Partners. All rights reserved.</span>
+          <span>Build. Manage. Grow.</span>
+        </div>
+      </div>
+    </footer>
+  );
+}
