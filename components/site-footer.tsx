@@ -1,4 +1,4 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 
@@ -28,15 +28,17 @@ export function SiteFooter() {
         <div>
           <p className="text-[10px] font-extrabold uppercase tracking-[.2em] text-mint">Explore</p>
           <div className="mt-5 flex flex-col gap-3 text-sm text-white/70">
-            <Link href="/services">Capabilities</Link>
-            <Link href="/work">Solutions & work</Link>
-            <Link href="/about">About us</Link>
+            <Link href="/services">Digital Services</Link>
+            <Link href="/#capabilities">Solutions</Link>
+            <Link href="/#industries">Industries</Link>
+            <Link href="/work">Our Work</Link>
+            <Link href="/about">About Us</Link>
             <Link href="/insights">Insights</Link>
           </div>
         </div>
         <div>
           <p className="text-[10px] font-extrabold uppercase tracking-[.2em] text-mint">
-            Start a conversation
+            Get in Touch
           </p>
           <a
             href="mailto:hello@kapicom.com"
@@ -49,7 +51,7 @@ export function SiteFooter() {
       </div>
       <div className="border-t border-white/10">
         <div className="container-shell flex flex-col justify-between gap-3 py-5 text-[11px] text-white/45 sm:flex-row">
-          <span>© {new Date().getFullYear()} KAPICOM Digital Partners. All rights reserved.</span>
+          <span>&copy; {new Date().getFullYear()} KAPICOM Digital Partners. All rights reserved.</span>
           <span>Build. Manage. Grow.</span>
         </div>
       </div>

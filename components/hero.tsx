@@ -1,9 +1,9 @@
-import Link from "next/link";
 import { ArrowDown, ArrowUpRight } from "lucide-react";
+import { Button } from "@/components/button";
 
 export function Hero() {
   return (
-    <section className="photo-grain relative flex min-h-[760px] items-end overflow-hidden bg-[#102F32] text-white">
+    <section className="photo-grain relative flex min-h-[560px] items-start overflow-hidden bg-[#102F32] text-white sm:min-h-[580px] md:min-h-[720px]">
       <div
         className="absolute inset-0 bg-cover bg-center"
         style={{
@@ -13,30 +13,42 @@ export function Hero() {
       />
       <div className="image-overlay absolute inset-0" />
       <div className="absolute inset-0 bg-gradient-to-t from-[#062729]/25 via-transparent to-[#062729]/10" />
-      <div className="container-shell relative z-10 pb-20 pt-44 md:pb-28">
-        <p className="mb-7 text-sm font-extrabold tracking-wide text-mint">
-          KAPICOM Digital Partners · Your connected growth partner
+      <div className="container-shell relative z-10 pb-10 pt-36 sm:pb-12 sm:pt-40 md:pb-10 md:pt-56">
+        <p className="mb-4 max-w-[34rem] text-[11px] font-extrabold leading-5 tracking-[.12em] text-mint sm:mb-5 sm:text-xs md:text-sm">
+          KAPICOM DIGITAL PARTNERS &middot; YOUR CONNECTED GROWTH PARTNER
         </p>
-        <h1 className="display-title max-w-[850px] text-[clamp(3rem,6vw,6rem)]">
+        <h1 className="display-title max-w-[760px] text-[clamp(2.35rem,8vw,5rem)] sm:text-[clamp(2.75rem,6vw,5rem)] md:text-[clamp(3.25rem,5.3vw,5rem)]">
           Make your next move <span className="serif text-mint">matter.</span>
         </h1>
-        <div className="mt-8 grid max-w-4xl gap-8 md:grid-cols-[1fr_auto] md:items-end">
-          <p className="max-w-[650px] text-base leading-8 text-white/80 md:text-lg">
-            From digital foundations to day-to-day operations and sustainable growth, we bring the
-            expertise and execution to keep your business moving forward.
+        <div className="mt-5 max-w-[680px] sm:mt-6">
+          <p className="max-w-[650px] text-[15px] leading-6 text-white/85 sm:text-base sm:leading-7 md:text-lg md:leading-8">
+            Your <span className="font-bold text-mint">digital delivery partner</span> for websites,
+            e-commerce and ongoing business operations. We bring strategy, specialist expertise and
+            hands-on execution together to help ambitious businesses{" "}
+            <span className="font-bold text-mint">build, manage and grow</span>.
           </p>
-          <Link href="/services" className="btn-light w-fit">
-            Explore our capabilities <ArrowUpRight size={17} />
-          </Link>
+          <div className="mt-5 flex flex-wrap items-center gap-3">
+            <form action="/services" className="w-fit max-w-full">
+              <Button type="submit" className="max-w-full shadow-lg shadow-black/15 focus-visible:ring-mint focus-visible:ring-offset-[#102F32]">
+                <span>Explore Our Services</span>
+                <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full border border-white/65">
+                  <ArrowUpRight size={15} strokeWidth={2.5} />
+                </span>
+              </Button>
+            </form>
+            <Button href="/contact" variant="secondaryDark" className="min-h-12 w-fit">
+              Let&apos;s Talk <ArrowUpRight size={16} />
+            </Button>
+          </div>
         </div>
-        <div className="mt-16 flex items-center gap-4 text-[10px] font-extrabold uppercase tracking-[.22em] text-white/55">
+        <div className="mt-7 flex flex-wrap items-center gap-x-3 gap-y-2 text-[9px] font-extrabold uppercase tracking-[.16em] text-white/55 sm:mt-8 sm:gap-x-4 sm:text-[10px] md:mt-12">
           <span className="h-px w-10 bg-mint" />
           <span>Build</span>
-          <span>·</span>
+          <span>&middot;</span>
           <span>Manage</span>
-          <span>·</span>
+          <span>&middot;</span>
           <span>Grow</span>
-          <span>·</span>
+          <span>&middot;</span>
           <span>Support</span>
         </div>
       </div>

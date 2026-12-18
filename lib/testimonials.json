@@ -1,0 +1,38 @@
+[
+  {
+    "project": "Ragazza Fashion",
+    "country": "Mexico",
+    "headline": "A digital experience that brought our business together.",
+    "quote": "Working with the team gave us a more connected way to manage our online store and day-to-day operations. From the storefront experience to product management and payments, the focus was on building something that could support our business as it continued to grow.",
+    "name": "Miguel Juarej",
+    "role": "CEO",
+    "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "project": "Weaventra",
+    "country": "India",
+    "headline": "A thoughtful approach from idea to execution.",
+    "quote": "The team took the time to understand our requirements and helped turn our ideas into a practical digital experience. Communication throughout the process was clear, and the overall approach made the project easier to move forward.",
+    "name": "Saru",
+    "role": "CEO",
+    "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "project": "Weaventra Admin",
+    "country": "India",
+    "headline": "A reliable partner for building our digital platform.",
+    "quote": "We appreciated the team's attention to our requirements and their focus on creating a solution that fits our business needs. The collaboration was smooth, with a practical approach to development and execution.",
+    "name": "Saru",
+    "role": "CEO",
+    "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "project": "SarkariMate",
+    "country": "India",
+    "headline": "They understood the vision and helped bring it to life.",
+    "quote": "Turning an idea into a digital platform requires more than development. We valued the team's involvement, understanding of the project vision and focus on building an experience around the needs of its intended users.",
+    "name": "Akasha Shah",
+    "role": "CEO",
+    "image": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=900&q=85"
+  }
+]

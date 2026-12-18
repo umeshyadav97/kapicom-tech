@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
 import { ArrowUpRight, CheckCircle2 } from "lucide-react";
+import { Button } from "@/components/button";
 export function ContactForm() {
  const [sent,setSent]=useState(false);
  const [form,setForm]=useState({name:"",email:"",company:"",service:"",message:""});
@@ -15,6 +16,6 @@ export function ContactForm() {
    <label className="field-label">What can we help with?<select name="service" value={form.service} onChange={update} className="field-input"><option value="">Select a service</option><option>Build</option><option>Manage</option><option>Grow</option><option>Support</option><option>Not sure yet</option></select></label>
   </div>
   <label className="field-label">A little about your project<textarea required rows={5} name="message" value={form.message} onChange={update} placeholder="Tell us what you're looking to achieve..." className="field-input resize-y"/></label>
-  <button className="btn-primary" type="submit">Send enquiry <ArrowUpRight size={17}/></button>
+  <Button type="submit">Send enquiry <ArrowUpRight size={17}/></Button>
  </form>;
 }

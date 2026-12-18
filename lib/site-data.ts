@@ -1,11 +1,12 @@
 import { Code2, Store, TrendingUp, Headset, Globe2, Layers3, Megaphone, ShoppingBag } from "lucide-react";
 
 export const navLinks = [
-  { label: "Capabilities", href: "/services" },
-  { label: "Solutions", href: "/work" },
+  { label: "What We Do", href: "/services" },
   { label: "Industries", href: "/#industries" },
+  { label: "Our Work", href: "/work" },
   { label: "About Us", href: "/about" },
-  { label: "Insights", href: "/insights" }
+  { label: "Insights", href: "/insights" },
+  { label: "Get in Touch", href: "/contact" }
 ];
 
 export const services = [
@@ -16,16 +17,12 @@ export const services = [
 ];
 
 export const industries = [
-  { title:"Retail & e-commerce", text:"Create better shopping experiences and more connected operations.", icon:ShoppingBag },
-  { title:"Growing businesses", text:"Build a digital foundation that can grow with your ambitions.", icon:Globe2 },
-  { title:"Professional services", text:"Make your expertise easier to discover, understand and engage.", icon:Layers3 },
-  { title:"Brands & makers", text:"Bring products, stories and customer experiences together.", icon:Megaphone }
+  { title:"Retail & E-commerce", text:"Create better shopping experiences and more connected operations.", icon:ShoppingBag },
+  { title:"Growing Businesses", text:"Build a digital foundation that can grow with your ambitions.", icon:Globe2 },
+  { title:"Professional Services", text:"Make your expertise easier to discover, understand and engage with.", icon:Layers3 },
+  { title:"Brands & Makers", text:"Bring products, stories and customer experiences together.", icon:Megaphone }
 ];
 
-export const projects = [
-  { title:"A considered commerce experience", category:"E-commerce · Digital experience", description:"A modern storefront and connected customer journey for a growing retail brand.", image:"https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1400&q=85", tag:"Commerce" },
-  { title:"A clearer digital platform", category:"Web development · Platform", description:"A responsive digital experience designed to make complex information easier to navigate.", image:"https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1400&q=85", tag:"Technology" }
-];
 
 export const faqs = [
   ["Can you work with an existing website or store?","Yes. We can review what you already have and recommend improvements, ongoing management or a larger rebuild where it makes sense."],

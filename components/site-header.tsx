@@ -1,9 +1,10 @@
-"use client";
+﻿"use client";
 import Link from "next/link";
 import Image from "next/image";
 import { useEffect, useState } from "react";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { navLinks } from "@/lib/site-data";
+import { Button } from "@/components/button";
 
 export function SiteHeader() {
   const [scrolled, setScrolled] = useState(false);
@@ -20,10 +21,10 @@ export function SiteHeader() {
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${scrolled ? "nav-solid" : "nav-glass"}`}
     >
-      <div className="mx-auto flex h-[96px] w-[calc(100%-40px)] max-w-[1680px] items-center gap-8 lg:w-[calc(100%-80px)]">
+      <div className="mx-auto flex h-[72px] w-[calc(100%-32px)] max-w-[1680px] items-center gap-4 sm:h-[80px] sm:w-[calc(100%-40px)] lg:w-[calc(100%-48px)] xl:h-[84px] xl:gap-5">
         <Link
           href="/"
-          className="flex w-[230px] shrink-0 items-center xl:w-[250px]"
+          className="flex w-[min(190px,calc(100vw-104px))] shrink-0 items-center sm:w-[190px] xl:w-[220px]"
           aria-label="KAPICOM Digital Partners home"
         >
           <Image
@@ -35,7 +36,7 @@ export function SiteHeader() {
             className="h-auto w-full"
           />
         </Link>
-        <nav className="hidden min-w-0 flex-1 items-center justify-center gap-6 rounded-full bg-[#0D5151]/80 px-7 py-5 text-[13px] font-extrabold text-white lg:flex xl:gap-8 xl:px-9">
+        <nav className="mx-auto hidden w-fit shrink-0 items-center justify-center gap-6 rounded-full bg-[#0D5151]/80 px-8 py-4 text-[13px] font-extrabold text-white xl:flex xl:gap-8 xl:px-10">
           {navLinks.map((link) => (
             <Link
               key={link.label}
@@ -46,27 +47,20 @@ export function SiteHeader() {
             </Link>
           ))}
         </nav>
-        <div className="ml-auto hidden shrink-0 items-center gap-6 xl:flex">
-          <Link
-            href="/contact"
-            className="text-xs font-semibold text-white/75 hover:text-white"
-          >
-            Get in touch
-          </Link>
-          <Link
-            href="/contact"
-            className="inline-flex items-center gap-3 rounded-full bg-[#248C80] px-5 py-3 text-xs font-extrabold text-white transition hover:bg-[#2FA496]"
-          >
-            Let&apos;s Talk <ArrowUpRight size={15} />
-          </Link>
+        <div className="hidden shrink-0 items-center gap-6 xl:flex">
+          <Button href="/contact">
+            Let&apos;s Talk <ArrowUpRight size={16} />
+          </Button>
         </div>
-        <button
-          className="ml-auto grid h-10 w-10 shrink-0 place-items-center rounded-full border border-white/30 text-white xl:hidden"
+        <Button
+          variant="icon"
+          className="ml-auto shrink-0 xl:hidden"
           aria-label={open ? "Close menu" : "Open menu"}
+          aria-expanded={open}
           onClick={() => setOpen(!open)}
         >
           {open ? <X /> : <Menu />}
-        </button>
+        </Button>
       </div>
       {open && (
         <div className="border-t border-white/10 bg-[#102F32] px-6 py-6 xl:hidden">
@@ -80,13 +74,9 @@ export function SiteHeader() {
                 {link.label}
               </Link>
             ))}
-            <Link
-              href="/contact"
-              onClick={() => setOpen(false)}
-              className="text-mint"
-            >
-              Let&apos;s Talk ↗
-            </Link>
+            <Button href="/contact" className="w-fit" onLinkClick={() => setOpen(false)}>
+              Let&apos;s Talk <ArrowUpRight size={16} />
+            </Button>
           </nav>
         </div>
       )}
