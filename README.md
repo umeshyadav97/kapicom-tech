@@ -38,6 +38,8 @@ This project is configured as a static Next.js export. To connect it to Cloudfla
 4. Set the production branch to `main`, the build command to `npm run build`, and the build output directory to `out`.
 5. Start the deployment. Future pushes to the production branch will trigger new deployments.
 
+Use a **Pages** project for this configuration. Do not add `npx wrangler deploy` as a deploy command; that sends this app through the Workers/OpenNext path, which is separate from the static Pages export.
+
 The site is static, so it does not require a Cloudflare Worker or environment variables. The contact form uses a `mailto:` link and opens the visitor's email app; it does not store submissions on the site.
 
 ## Design system
