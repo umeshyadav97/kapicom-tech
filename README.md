@@ -28,6 +28,18 @@ npm run dev
 ```
 Open http://localhost:3000.
 
+## Deploy to Cloudflare Pages
+
+This project is configured as a static Next.js export. To connect it to Cloudflare Pages:
+
+1. Push the project to a GitHub or GitLab repository.
+2. In Cloudflare, create a Pages project and connect that repository.
+3. Select **Next.js (Static HTML Export)** as the framework preset.
+4. Set the production branch to `main`, the build command to `npm run build`, and the build output directory to `out`.
+5. Start the deployment. Future pushes to the production branch will trigger new deployments.
+
+The site is static, so it does not require a Cloudflare Worker or environment variables. The contact form uses a `mailto:` link and opens the visitor's email app; it does not store submissions on the site.
+
 ## Design system
 - Deep evergreen: `#102F32`
 - Secondary evergreen: `#183556`
