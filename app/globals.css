@@ -31,6 +31,20 @@ select {
   width: min(1240px, calc(100% - 64px));
   margin-inline: auto;
 }
+.work-shell {
+  width: calc(100% - clamp(32px, 5vw, 96px));
+  margin-inline: auto;
+}
+.wide-shell {
+  width: calc(100% - clamp(40px, 7vw, 144px));
+  max-width: 1720px;
+  margin-inline: auto;
+}
+@media (min-width: 1920px) {
+  .wide-shell {
+    max-width: min(2400px, calc(100% - 10vw));
+  }
+}
 .eyebrow {
   display: inline-flex;
   align-items: center;
@@ -127,6 +141,13 @@ select {
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+.nav-light {
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(8, 43, 46, 0.1);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
 }
 .custom-cursor-ring,
 .custom-cursor-dot {

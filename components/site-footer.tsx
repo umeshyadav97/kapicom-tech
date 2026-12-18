@@ -41,10 +41,10 @@ export function SiteFooter() {
             Get in Touch
           </p>
           <a
-            href="mailto:hello@kapicom.com"
+            href="mailto:dev.umeshyadav97@gmail.com"
             className="mt-5 inline-flex items-center gap-2 text-sm text-white/80 hover:text-mint"
           >
-            hello@kapicom.com <ArrowUpRight size={14} />
+            dev.umeshyadav97@gmail.com <ArrowUpRight size={14} />
           </a>
           <p className="mt-3 text-xs text-white/45">Working with businesses worldwide.</p>
         </div>

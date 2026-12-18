@@ -6,7 +6,7 @@ export function ContactForm() {
  const [sent,setSent]=useState(false);
  const [form,setForm]=useState({name:"",email:"",company:"",service:"",message:""});
  const update=(e:React.ChangeEvent<HTMLInputElement|HTMLTextAreaElement|HTMLSelectElement>)=>setForm({...form,[e.target.name]:e.target.value});
- const submit=(e:React.FormEvent)=>{e.preventDefault();const subject=encodeURIComponent(`New enquiry from ${form.name}`);const body=encodeURIComponent(`Name: ${form.name}\nEmail: ${form.email}\nCompany: ${form.company}\nService: ${form.service}\n\n${form.message}`);window.location.href=`mailto:hello@kapicom.com?subject=${subject}&body=${body}`;setSent(true);};
+ const submit=(e:React.FormEvent)=>{e.preventDefault();const subject=encodeURIComponent(`New enquiry from ${form.name}`);const body=encodeURIComponent(`Name: ${form.name}\nEmail: ${form.email}\nCompany: ${form.company}\nService: ${form.service}\n\n${form.message}`);window.location.href=`mailto:dev.umeshyadav97@gmail.com?subject=${subject}&body=${body}`;setSent(true);};
  return <form onSubmit={submit} className="space-y-5">
   {sent&&<p className="flex items-center gap-2 rounded-xl bg-mist p-4 text-sm text-deep"><CheckCircle2 size={17}/> Your email app should open with your enquiry ready to send.</p>}
   <div className="grid gap-5 sm:grid-cols-2">

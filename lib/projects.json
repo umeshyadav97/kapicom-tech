@@ -1,35 +1,62 @@
-[
+﻿[
   {
     "client": "Ragazza Fashion",
-    "title": "A considered commerce experience",
-    "category": "E-commerce \u00b7 Digital Experience",
+    "title": "A connected fashion commerce experience",
+    "category": "E-commerce Â· Digital Experience",
     "contribution": "E-commerce storefront design and development",
-    "description": "A modern storefront and connected customer journey for a growing retail brand.",
+    "description": "Developed a multi-domain fashion e-commerce experience, bringing together product discovery, storefront functionality and a consistent shopping journey across the brand\u0027s digital presence.",
     "url": "https://ragazza.fashion/",
     "image": "https://ragazza.fashion/assets/files/web/raw/hero-banner",
     "initials": "RF",
-    "featured": true
+    "featured": true,
+    "gallery": []
   },
   {
-    "client": "",
-    "title": "A clearer digital platform",
-    "category": "Web Development \u00b7 Platform",
-    "contribution": "Responsive digital platform design and development",
-    "description": "A responsive digital experience designed to make complex information easier to navigate.",
-    "url": "/work",
-    "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1400&q=85",
-    "initials": "DP",
-    "featured": true
+    "client": "SarkariMate",
+    "title": "Making government job information easier to access",
+    "category": "AI Â· Web Platform Â· Information Technology",
+    "contribution": "Platform development and AI-powered user experiences",
+    "description": "An AI-powered government jobs platform designed to simplify recruitment information for Indian aspirants through job discovery, structured notifications and intelligent summaries.",
+    "url": "https://sarkarimate.com/",
+    "image": "/projects/sarkarimate-home.png",
+    "initials": "SM",
+    "featured": true,
+    "gallery": []
   },
   {
-    "client": "Weaventra",
-    "title": "Weaventra storefront",
-    "category": "E-commerce storefront",
-    "contribution": "Online storefront development",
-    "description": "Built a live storefront that brings Weaventra's products to customers online and supports the brand's digital growth.",
+    "client": "WEAVENTRA",
+    "title": "A modern product-focused storefront",
+    "category": "E-commerce Â· Product Catalogue",
+    "contribution": "Storefront development and product catalogue integration",
+    "description": "Built an e-commerce storefront to bring product collections, structured catalogues and product information together in a modern shopping experience, creating a foundation for the brand\u0027s online presence.",
     "url": "https://weaventra-storefront.netlify.app/",
-    "image": "",
+    "image": "/projects/weaventra-storefront.png",
     "initials": "W",
-    "featured": false
+    "featured": false,
+    "gallery": []
+  },
+  {
+    "client": "WEAVENTRA Customer",
+    "title": "A more considered way to shop",
+    "category": "E-commerce · Customer Experience",
+    "contribution": "Customer storefront and product discovery",
+    "description": "Created a clear, category-led shopping experience that helps customers browse products and move confidently from discovery to purchase.",
+    "url": "",
+    "image": "/projects/weaventra-customer-shop.png",
+    "initials": "WS",
+    "featured": false,
+    "gallery": []
+  },
+  {
+    "client": "WEAVENTRA Admin",
+    "title": "A clearer view of store operations",
+    "category": "E-commerce · Admin Platform",
+    "contribution": "Admin dashboard and management experience",
+    "description": "Built an admin experience that brings key store activity, product data and operational tools into one organised workspace.",
+    "url": "",
+    "image": "/projects/weaventra-admin-login.png",
+    "initials": "WA",
+    "featured": false,
+    "gallery": ["/projects/weaventra-admin-dashboard.png"]
   }
 ]

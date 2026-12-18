@@ -1,10 +1,63 @@
-import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
 import { SectionHeading } from "@/components/section-heading";
 import { CtaPanel } from "@/components/cta-panel";
 import { services } from "@/lib/site-data";
+import { ServiceDescription } from "@/components/service-description";
 
 export const metadata = { title: "Digital Services" };
 export default function ServicesPage() {
- return <main className="pt-[82px]"><section className="bg-deep py-24 text-white md:py-32"><div className="container-shell"><p className="eyebrow !text-mint">Digital services</p><h1 className="display-title mt-7 max-w-5xl text-5xl sm:text-6xl lg:text-7xl">The expertise to <span className="serif text-mint">move business</span> forward.</h1><p className="mt-8 max-w-2xl text-base leading-8 text-white/70">A connected set of services designed to help you build a stronger digital presence, run it with confidence and keep growing.</p></div></section><section className="section-pad bg-paper"><div className="container-shell"><SectionHeading eyebrow="How we help" title={<>Four services. <span className="serif text-teal">One connected approach.</span></>}/><div className="mt-14 divide-y divide-line border-y border-line">{services.map(s=><Link key={s.slug} href={`/services/${s.slug}`} className="group grid gap-5 py-9 md:grid-cols-[80px_.8fr_1.2fr_auto] md:items-center"><span className="text-xs font-extrabold tracking-widest text-teal">{s.number}</span><h2 className="text-3xl font-semibold tracking-tight">{s.title}</h2><p className="max-w-xl text-sm leading-7 text-muted">{s.description}</p><ArrowUpRight className="text-teal transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"/></Link>)}</div></div></section><CtaPanel/></main>;
+  return (
+    <main className="pt-[82px]">
+      <section className="bg-deep py-20 text-white ">
+        <div className="container-shell">
+          <p className="eyebrow !text-mint">WHAT WE DO</p>
+          <h1 className="display-title mt-7 max-w-5xl text-5xl sm:text-6xl lg:text-7xl">
+            Digital solutions that{" "}
+            <span className="serif text-mint">solve real business challenges.</span>
+          </h1>
+          <p className="mt-8 max-w-3xl text-base leading-8 text-white/70">
+            From building your business website to managing online stores and improving your digital
+            visibility, we help businesses put the right digital tools and operations in place.
+          </p>
+          <p className="mt-5 max-w-3xl text-base leading-8 text-white/70">
+            Whether you&apos;re taking your business online, selling across marketplaces or
+            improving an existing digital presence, we bring the expertise and execution to move
+            things forward.
+          </p>
+        </div>
+      </section>
+      <section className="section-pad bg-paper">
+        <div className="container-shell">
+          <SectionHeading
+            eyebrow="HOW WE HELP"
+            title={
+              <>
+                Four services. <span className="serif text-teal">One connected approach.</span>
+              </>
+            }
+            // description="From establishing your online presence to managing everyday digital operations, we help businesses solve practical challenges with the right technology, platforms and expertise."
+          />
+          <div className="mt-10 divide-y divide-line border-y border-line sm:mt-12">
+            {services.map((s) => (
+              <article
+                key={s.slug}
+                className="grid gap-4 py-7 sm:gap-5 sm:py-8 md:grid-cols-[64px_.7fr_1.3fr] md:items-start lg:grid-cols-[80px_.8fr_1.2fr]"
+              >
+                <span className="text-xs font-extrabold tracking-widest text-teal">{s.number}</span>
+                <h2 className="text-2xl font-semibold tracking-tight sm:text-3xl">{s.title}</h2>
+                <div className="max-w-2xl">
+                  <p className="text-sm font-bold leading-6 text-ink">
+                    <ServiceDescription service={s.slug} text={s.subtitle} />
+                  </p>
+                  <p className="mt-2 text-sm leading-7 text-muted">
+                    <ServiceDescription service={s.slug} text={s.description} />
+                  </p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+      <CtaPanel />
+    </main>
+  );
 }
