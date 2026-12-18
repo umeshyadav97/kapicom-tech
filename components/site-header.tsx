@@ -20,7 +20,7 @@ export function SiteHeader() {
   }, [pathname]);
 
   const useLightHeader = pathname !== "/" && !scrolled;
-  const logoSrc = useLightHeader ? "/kapicom-logo-darkbg.png" : "/kapicom-logo-white.png";
+  const logoSrc = useLightHeader ? "/kapicom-logo-teal.png" : "/kapicom-logo-white.png";
 
   return (
     <header
