@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   description:
     "A connected digital partner for building, managing and growing ambitious businesses.",
   icons: {
-    icon: "/kapicom-favicon-dark.png?v=2",
+    icon: "/kapicom-logo-dark.png",
   },
 };
 
