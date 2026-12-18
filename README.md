@@ -28,19 +28,17 @@ npm run dev
 ```
 Open http://localhost:3000.
 
-## Deploy to Cloudflare Pages
+## Deploy to Cloudflare Workers Static Assets
 
-This project is configured as a static Next.js export. To connect it to Cloudflare Pages:
+This project builds to a static Next.js export in `out/`. `wrangler.jsonc` points Cloudflare Workers Static Assets at that directory, so the site deploys without the OpenNext adapter.
 
-1. Push the project to a GitHub or GitLab repository.
-2. In Cloudflare, create a Pages project and connect that repository.
-3. Select **Next.js (Static HTML Export)** as the framework preset.
-4. Set the production branch to `main`, the build command to `npm run build`, and the build output directory to `out`.
-5. Start the deployment. Future pushes to the production branch will trigger new deployments.
+For a Workers Builds project connected to this repository, use:
 
-Use a **Pages** project for this configuration. Do not add `npx wrangler deploy` as a deploy command; that sends this app through the Workers/OpenNext path, which is separate from the static Pages export.
+- Build command: `npm run build`
+- Deploy command: `npx wrangler deploy`
+- Run both commands from the repository root.
 
-The site is static, so it does not require a Cloudflare Worker or environment variables. The contact form uses a `mailto:` link and opens the visitor's email app; it does not store submissions on the site.
+Do not enable Cloudflare's automatic Next.js/OpenNext adapter for this static export. Wrangler uses `wrangler.jsonc` to publish `out/` directly. The contact form uses a `mailto:` link and opens the visitor's email app; it does not store submissions on the site.
 
 ## Design system
 - Deep evergreen: `#102F32`

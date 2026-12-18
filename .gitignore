@@ -26,6 +26,9 @@ pnpm-debug.log*
 
 # Deployment
 .vercel/
+.wrangler/
+.open-next/
+.dev.vars*
 
 # Testing
 coverage/
