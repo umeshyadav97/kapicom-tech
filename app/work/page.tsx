@@ -1,8 +1,13 @@
 import { ArrowUpRight } from "lucide-react";
 import { CtaPanel } from "@/components/cta-panel";
 import projects from "@/lib/projects.json";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata = { title: "Solutions & Work" };
+export const metadata = pageMetadata(
+  "/work",
+  "Selected Website and E-commerce Projects",
+  "Explore KAPICOM's e-commerce and digital platform projects, including Ragazza Fashion, SarkariMate and separate Weaventra storefront and admin experiences.",
+);
 
 export default function WorkPage() {
   return (
@@ -14,27 +19,25 @@ export default function WorkPage() {
             Thoughtful work. <span className="serif text-mint">Real progress.</span>
           </h1>
           <p className="mt-6 max-w-2xl text-[15px] leading-7 text-white/70 sm:mt-8 sm:text-base sm:leading-8">
-            A glimpse of the digital experiences and business challenges we help move forward.
+            A selection of e-commerce experiences and digital platforms built to support product
+            discovery, customer journeys and day-to-day operations.
           </p>
         </div>
       </section>
 
       <section className="section-pad bg-paper">
         <div className="work-shell grid grid-cols-1 gap-5 sm:gap-6 lg:grid-cols-2 xl:gap-8">
-          {projects.map((project, index) => (
-            <a
-              href={project.url}
-              key={project.client}
-              target={project.url.startsWith("http") ? "_blank" : undefined}
-              rel={project.url.startsWith("http") ? "noreferrer" : undefined}
-              className="group min-w-0 overflow-hidden rounded-2xl border border-line bg-white transition-shadow hover:shadow-card focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-4"
-            >
+          {projects.map((project, index) => {
+            const cardContent = (
+              <>
               <div className="relative flex aspect-[1.55] min-h-[190px] items-end justify-between overflow-hidden bg-[#EAF1ED] p-4 sm:aspect-[2.1] sm:min-h-[240px] sm:p-6 xl:min-h-[280px]">
                 {project.image && (
                   <img
                     src={project.image}
-                    alt={`${project.title} website banner`}
-                    className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.02]"
+                    alt={`${project.client} project preview: ${project.title}`}
+                    loading="lazy"
+                    decoding="async"
+                    className={`absolute inset-0 h-full w-full object-cover object-center ${project.url ? "transition-transform duration-700 group-hover:scale-[1.02]" : ""}`}
                   />
                 )}
                 {project.image && (
@@ -81,14 +84,37 @@ export default function WorkPage() {
                   <h2 className="text-xl font-bold tracking-tight text-ink sm:text-2xl">
                     {project.title}
                   </h2>
-                  <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-line text-teal transition-colors group-hover:border-teal group-hover:bg-teal group-hover:text-white">
-                    <ArrowUpRight size={18} />
-                  </span>
+                  {project.url && (
+                    <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-line text-teal transition-colors group-hover:border-teal group-hover:bg-teal group-hover:text-white">
+                      <ArrowUpRight size={18} />
+                    </span>
+                  )}
                 </div>
                 <p className="mt-3 max-w-xl text-sm leading-7 text-muted">{project.description}</p>
               </div>
-            </a>
-          ))}
+              </>
+            );
+            const className = project.url
+              ? "group min-w-0 overflow-hidden rounded-2xl border border-line bg-white transition-shadow hover:shadow-card focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-4"
+              : "min-w-0 overflow-hidden rounded-2xl border border-line bg-white";
+
+            return project.url ? (
+              <a
+                data-reveal
+                href={project.url}
+                key={project.client}
+                target={project.url.startsWith("http") ? "_blank" : undefined}
+                rel={project.url.startsWith("http") ? "noreferrer" : undefined}
+                className={className}
+              >
+                {cardContent}
+              </a>
+            ) : (
+              <article data-reveal key={project.client} className={className}>
+                {cardContent}
+              </article>
+            );
+          })}
         </div>
       </section>
 

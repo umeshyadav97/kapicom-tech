@@ -2,8 +2,13 @@ import { ArrowUpRight } from "lucide-react";
 import { Button } from "@/components/button";
 import { SectionHeading } from "@/components/section-heading";
 import { CtaPanel } from "@/components/cta-panel";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata = { title: "Insights" };
+export const metadata = pageMetadata(
+  "/insights",
+  "Digital Business, E-commerce and SEO Insights",
+  "Practical perspectives from KAPICOM Digital Partners on websites, e-commerce, local SEO, digital marketing, product operations and business technology.",
+);
 
 const topics = [
   {
@@ -95,6 +100,7 @@ export default function InsightsPage() {
           <div className="mt-9 grid gap-4 sm:mt-12 sm:grid-cols-2 sm:gap-5 xl:grid-cols-3">
             {topics.map((topic) => (
               <article
+                data-reveal
                 key={topic.number}
                 className="flex h-full flex-col rounded-2xl border border-line bg-white p-5 sm:p-6"
               >

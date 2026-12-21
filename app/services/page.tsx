@@ -2,8 +2,13 @@ import { SectionHeading } from "@/components/section-heading";
 import { CtaPanel } from "@/components/cta-panel";
 import { services } from "@/lib/site-data";
 import { ServiceDescription } from "@/components/service-description";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata = { title: "Digital Services" };
+export const metadata = pageMetadata(
+  "/services",
+  "Website, E-commerce, SEO and Support Services",
+  "KAPICOM offers website development, e-commerce and marketplace management, SEO, digital marketing and technical support in Bhadohi and across India.",
+);
 export default function ServicesPage() {
   return (
     <main className="pt-[82px]">
@@ -15,13 +20,15 @@ export default function ServicesPage() {
             <span className="serif text-mint">solve real business challenges.</span>
           </h1>
           <p className="mt-8 max-w-3xl text-base leading-8 text-white/70">
-            From building your business website to managing online stores and improving your digital
-            visibility, we help businesses put the right digital tools and operations in place.
+            From website and e-commerce development to search engine optimisation, store operations
+            and ongoing technical support, we help businesses put the right digital tools and
+            expertise in place.
           </p>
           <p className="mt-5 max-w-3xl text-base leading-8 text-white/70">
-            Whether you&apos;re taking your business online, selling across marketplaces or
-            improving an existing digital presence, we bring the expertise and execution to move
-            things forward.
+            Based in Bhadohi, Uttar Pradesh, we support businesses in Varanasi, Mirzapur and across
+            India. Whether you&apos;re taking your business online, selling across marketplaces or
+            improving an existing digital presence, we bring practical expertise and hands-on
+            execution.
           </p>
         </div>
       </section>
@@ -39,6 +46,7 @@ export default function ServicesPage() {
           <div className="mt-10 divide-y divide-line border-y border-line sm:mt-12">
             {services.map((s) => (
               <article
+                data-reveal
                 key={s.slug}
                 className="grid gap-4 py-7 sm:gap-5 sm:py-8 md:grid-cols-[64px_.7fr_1.3fr] md:items-start lg:grid-cols-[80px_.8fr_1.2fr]"
               >

@@ -22,6 +22,7 @@ export function IndustriesSection() {
             const Icon = item.icon;
             return (
               <article
+                data-reveal
                 key={item.title}
                 className="group min-w-0 rounded-2xl border border-white/10 bg-white/[0.035] p-5 transition-colors duration-200 hover:border-mint/40 hover:bg-white/[0.07] sm:p-6 lg:p-5 xl:p-6"
               >
@@ -40,8 +41,8 @@ export function IndustriesSection() {
           })}
         </div>
         <div className="mt-8">
-          <Button href="/work" variant="primary">
-            Explore Industries <ArrowUpRight size={16} />
+          <Button href="/services" variant="primary">
+            Explore Relevant Services <ArrowUpRight size={16} />
           </Button>
         </div>
       </div>

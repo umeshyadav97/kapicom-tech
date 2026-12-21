@@ -28,12 +28,12 @@ export function SiteFooter() {
         <div>
           <p className="text-[10px] font-extrabold uppercase tracking-[.2em] text-mint">Explore</p>
           <div className="mt-5 flex flex-col gap-3 text-sm text-white/70">
-            <Link href="/services">Digital Services</Link>
-            <Link href="/#capabilities">Solutions</Link>
-            <Link href="/#industries">Industries</Link>
-            <Link href="/work">Our Work</Link>
-            <Link href="/about">About Us</Link>
-            <Link href="/insights">Insights</Link>
+            <Link className="transition-colors duration-200 hover:text-mint focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint" href="/services">What We Do</Link>
+            <Link className="transition-colors duration-200 hover:text-mint focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint" href="/#industries">Industries</Link>
+            <Link className="transition-colors duration-200 hover:text-mint focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint" href="/work">Our Work</Link>
+            <Link className="transition-colors duration-200 hover:text-mint focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint" href="/about">About Us</Link>
+            <Link className="transition-colors duration-200 hover:text-mint focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint" href="/insights">Insights</Link>
+            <Link className="transition-colors duration-200 hover:text-mint focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint" href="/contact">Get in Touch</Link>
           </div>
         </div>
         <div>
@@ -42,7 +42,7 @@ export function SiteFooter() {
           </p>
           <a
             href="mailto:dev.umeshyadav97@gmail.com"
-            className="mt-5 inline-flex items-center gap-2 text-sm text-white/80 hover:text-mint"
+            className="mt-5 inline-flex items-center gap-2 text-sm text-white/80 transition-colors duration-200 hover:text-mint focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint"
           >
             dev.umeshyadav97@gmail.com <ArrowUpRight size={14} />
           </a>

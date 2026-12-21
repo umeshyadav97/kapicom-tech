@@ -15,7 +15,7 @@ export function SelectedWorkSection() {
                 Thoughtful work. <span className="serif text-teal">Real progress.</span>
               </>
             }
-            description="A glimpse of the digital experiences and business challenges we help move forward."
+            description="A selection of e-commerce experiences and digital platforms built to support product discovery, customer journeys and day-to-day operations."
           />
         </div>
         <div className="mt-8 grid gap-5 sm:mt-10 md:grid-cols-2 lg:mt-12">
@@ -23,6 +23,7 @@ export function SelectedWorkSection() {
             .filter((project) => project.featured)
             .map((project, index) => (
               <a
+                data-reveal
                 href={project.url}
                 key={project.client}
                 target={project.url.startsWith("http") ? "_blank" : undefined}

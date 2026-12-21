@@ -22,10 +22,10 @@ export function Hero() {
         </h1>
         <div className="mt-5 max-w-[680px] sm:mt-6">
           <p className="max-w-[650px] text-[15px] leading-6 text-white/85 sm:text-base sm:leading-7 md:text-lg md:leading-8">
-            Your <span className="font-bold text-mint">digital delivery partner</span> for websites,
-            e-commerce and ongoing business operations. We bring strategy, specialist expertise and
-            hands-on execution together to help ambitious businesses{" "}
-            <span className="font-bold text-mint">build, manage and grow</span>.
+            Your <span className="font-bold text-mint">digital growth partner</span> for websites,
+            e-commerce and online operations. We help businesses in Bhadohi, Varanasi and across
+            India build their online presence, manage digital storefronts and reach more customers
+            through SEO, digital marketing and ongoing technical support.
           </p>
           <div className="mt-5 flex flex-wrap items-center gap-3">
             <form action="/services" className="w-fit max-w-full">

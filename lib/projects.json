@@ -2,9 +2,9 @@
   {
     "client": "Ragazza Fashion",
     "title": "A connected fashion commerce experience",
-    "category": "E-commerce Â· Digital Experience",
+    "category": "E-commerce · Digital Experience",
     "contribution": "E-commerce storefront design and development",
-    "description": "Developed a multi-domain fashion e-commerce experience, bringing together product discovery, storefront functionality and a consistent shopping journey across the brand\u0027s digital presence.",
+    "description": "Designed and developed an e-commerce storefront that brings product discovery and a consistent shopping experience together across the brand\u0027s digital presence.",
     "url": "https://ragazza.fashion/",
     "image": "https://ragazza.fashion/assets/files/web/raw/hero-banner",
     "initials": "RF",
@@ -14,9 +14,9 @@
   {
     "client": "SarkariMate",
     "title": "Making government job information easier to access",
-    "category": "AI Â· Web Platform Â· Information Technology",
+    "category": "AI · Web Platform · Information Technology",
     "contribution": "Platform development and AI-powered user experiences",
-    "description": "An AI-powered government jobs platform designed to simplify recruitment information for Indian aspirants through job discovery, structured notifications and intelligent summaries.",
+    "description": "Developed an AI-powered government jobs platform to organize recruitment information, job discovery, structured notifications and intelligent summaries for Indian aspirants.",
     "url": "https://sarkarimate.com/",
     "image": "/projects/sarkarimate-home.png",
     "initials": "SM",
@@ -26,7 +26,7 @@
   {
     "client": "WEAVENTRA",
     "title": "A modern product-focused storefront",
-    "category": "E-commerce Â· Product Catalogue",
+    "category": "E-commerce · Product Catalogue",
     "contribution": "Storefront development and product catalogue integration",
     "description": "Built an e-commerce storefront to bring product collections, structured catalogues and product information together in a modern shopping experience, creating a foundation for the brand\u0027s online presence.",
     "url": "https://weaventra-storefront.netlify.app/",
