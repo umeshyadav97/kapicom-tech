@@ -21,6 +21,9 @@ body {
 a {
   text-decoration: none;
 }
+[id] {
+  scroll-margin-top: 96px;
+}
 button,
 input,
 textarea,
@@ -149,6 +152,59 @@ select {
   border-bottom: 1px solid rgba(8, 43, 46, 0.1);
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
 }
+.navigation-progress {
+  position: fixed;
+  inset: 0 auto auto 0;
+  z-index: 60;
+  width: 0;
+  height: 2px;
+  opacity: 0;
+  pointer-events: none;
+  background: linear-gradient(90deg, #a9d3c9, #2fa496);
+  transition: width 180ms ease-out, opacity 140ms ease-out;
+}
+.navigation-progress.is-loading {
+  width: 72%;
+  opacity: 1;
+}
+.navigation-progress.is-complete {
+  width: 100%;
+  opacity: 0;
+}
+.mobile-nav-panel {
+  max-height: 0;
+  overflow: hidden;
+  padding: 0 24px;
+  border-top-color: transparent;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-6px);
+  transition:
+    max-height 240ms ease,
+    padding 240ms ease,
+    opacity 180ms ease,
+    transform 180ms ease,
+    border-color 180ms ease;
+}
+.mobile-nav-panel.is-open {
+  max-height: calc(100vh - 72px);
+  max-height: calc(100dvh - 72px);
+  overflow-y: auto;
+  padding-block: 24px;
+  border-top-color: rgba(255, 255, 255, 0.1);
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+.has-scroll-reveals [data-reveal] {
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 420ms ease, transform 420ms ease;
+}
+.has-scroll-reveals [data-reveal].is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
 .custom-cursor-ring,
 .custom-cursor-dot {
   position: fixed;
@@ -169,11 +225,21 @@ select {
   border-radius: 50%;
   background: #a9d3c9;
 }
-@media (hover: hover) and (pointer: fine) {
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
   body,
   a,
   button {
     cursor: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .custom-cursor-ring,
+  .custom-cursor-dot {
+    display: none;
+  }
+  .has-scroll-reveals [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
   }
 }
 @media (hover: none), (pointer: coarse) {

@@ -40,6 +40,8 @@ For a Workers Builds project connected to this repository, use:
 
 Do not enable Cloudflare's automatic Next.js/OpenNext adapter for this static export. Wrangler uses `wrangler.jsonc` to publish `out/` directly. The contact form uses a `mailto:` link and opens the visitor's email app; it does not store submissions on the site.
 
+Set `NEXT_PUBLIC_SITE_URL` to the canonical public origin before building. The default is the current Cloudflare Workers URL; set the variable to the custom domain when one is configured. This value is used for canonical metadata, the sitemap, robots.txt and structured data.
+
 ## Design system
 - Deep evergreen: `#102F32`
 - Secondary evergreen: `#183556`
@@ -59,10 +61,9 @@ The palette follows the supplied KAPICOM identity board. Manrope is used as a cl
 - Contact form validates required fields and prepares an email draft using `mailto:`.
 
 ## Before production
-1. Replace `KAPICOM Digital Partners` with your final agency brand.
-2. Update the contact email in `components/site-footer.tsx` and `components/contact-form.tsx`.
-3. Replace the Unsplash photography with properly licensed images that match your actual services and client sectors.
-4. Replace illustrative portfolio cards with real approved projects. Do not present placeholders as client work.
-5. Publish real testimonials, client logos, performance metrics and claims only when substantiated.
-6. Connect the contact form to a backend or form service if you want submissions without the visitor's email app.
-7. Add privacy policy, terms and cookie consent if required for your markets.
+1. Set `NEXT_PUBLIC_SITE_URL` to the canonical production domain before building.
+2. Replace the externally hosted hero photography with an approved local asset when available.
+3. Confirm project descriptions, testimonial names and quotes are approved for publication. Do not add unverified outcomes or ratings.
+4. Update the contact email in `components/site-footer.tsx` and `components/contact-form.tsx` when a business address is ready.
+5. Connect the contact form to a backend or form service if you want submissions without the visitor's email app.
+6. Add privacy policy, terms and cookie consent if required for your markets.

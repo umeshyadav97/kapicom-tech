@@ -1,4 +1,5 @@
 "use client";
+
 import { useEffect, useRef } from "react";
 
 export function CustomCursor() {
@@ -6,9 +7,11 @@ export function CustomCursor() {
   const outlineRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
+    const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
     const mouse = { x: window.innerWidth / 2, y: window.innerHeight / 2 };
     const position = { x: mouse.x, y: mouse.y };
     let frameId = 0;
+    let running = false;
 
     const handleMouseMove = (event: MouseEvent) => {
       mouse.x = event.clientX;
@@ -27,16 +30,38 @@ export function CustomCursor() {
       frameId = window.requestAnimationFrame(animate);
     };
 
-    window.addEventListener("mousemove", handleMouseMove);
-    frameId = window.requestAnimationFrame(animate);
-    return () => {
+    const start = () => {
+      if (running) return;
+      running = true;
+      window.addEventListener("mousemove", handleMouseMove);
+      frameId = window.requestAnimationFrame(animate);
+    };
+
+    const stop = () => {
+      if (!running) return;
+      running = false;
       window.removeEventListener("mousemove", handleMouseMove);
       window.cancelAnimationFrame(frameId);
     };
+
+    const updateMotion = (event: MediaQueryListEvent) => {
+      if (event.matches) stop();
+      else start();
+    };
+
+    motionPreference.addEventListener("change", updateMotion);
+    if (!motionPreference.matches) start();
+
+    return () => {
+      motionPreference.removeEventListener("change", updateMotion);
+      stop();
+    };
   }, []);
 
-  return <>
-    <div ref={outlineRef} className="custom-cursor-ring" aria-hidden="true" />
-    <div ref={dotRef} className="custom-cursor-dot" aria-hidden="true" />
-  </>;
+  return (
+    <>
+      <div ref={outlineRef} className="custom-cursor-ring" aria-hidden="true" />
+      <div ref={dotRef} className="custom-cursor-dot" aria-hidden="true" />
+    </>
+  );
 }

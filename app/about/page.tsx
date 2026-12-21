@@ -1,7 +1,12 @@
 import { SectionHeading } from "@/components/section-heading";
 import { CtaPanel } from "@/components/cta-panel";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata = { title: "About Us" };
+export const metadata = pageMetadata(
+  "/about",
+  "Our Story",
+  "Meet Umesh Yadav, KAPICOM founder. Discover the software experience, Bhadohi roots and practical digital approach behind the agency.",
+);
 export default function AboutPage() {
   return (
     <main className="pt-[82px]">
@@ -28,15 +33,15 @@ export default function AboutPage() {
               <span className="serif text-teal">A vision beyond borders.</span>
             </h2>
             <p className="mt-6 text-sm leading-7 text-muted sm:mt-7 sm:text-base sm:leading-8">
-              I&apos;m Umesh Yadav, founder of KAPICOM Digital Partners. With around six years of
-              experience in the software industry, I&apos;ve had the opportunity to work on projects
-              across e-commerce, fintech and digital platforms, collaborating with businesses and
-              teams in India and internationally, including Mexico, the United States and Australia.
+              I&apos;m Umesh Yadav, founder of KAPICOM Digital Partners. Over approximately six years
+              in the software industry, I&apos;ve contributed to projects across e-commerce, fintech
+              and digital platforms, working with businesses and teams in India and international
+              markets including Mexico, the United States and Australia.
             </p>
             <p className="mt-4 text-sm leading-7 text-muted sm:mt-5 sm:text-base sm:leading-8">
-              Working across different industries has given me a practical understanding of how
-              technology can help businesses improve their operations, build stronger digital
-              experiences and reach more customers.
+              That experience has shown me how the right technology can improve business
+              operations, create stronger digital experiences and help companies reach more
+              customers.
             </p>
 
             <div className="my-7 border-t border-line sm:my-8" />
@@ -62,7 +67,7 @@ export default function AboutPage() {
             </p>
           </div>
 
-          <div className="relative order-1 mx-auto w-full max-w-[640px] overflow-hidden rounded-2xl bg-[#EAF1ED] lg:order-1 lg:mx-0 lg:max-w-none">
+          <div data-reveal className="relative order-1 mx-auto w-full max-w-[640px] overflow-hidden rounded-2xl bg-[#EAF1ED] lg:order-1 lg:mx-0 lg:max-w-none">
             <div className="aspect-[4/5] lg:aspect-[3/4]">
               <img
                 src="/images/umesh-yadav-founder.png"
@@ -103,6 +108,7 @@ export default function AboutPage() {
               ["03", "Progress", "We focus on useful improvements that create value over time."],
             ].map(([number, title, description], index) => (
               <article
+                data-reveal
                 key={number}
                 className={`grid grid-cols-[40px_1fr] gap-3 py-6 sm:gap-4 sm:py-7 md:grid-cols-1 md:gap-0 md:py-8 ${index > 0 ? "border-t border-line md:border-l md:border-t-0 md:pl-6 lg:pl-9" : ""} ${index < 2 ? "md:pr-6 lg:pr-9" : ""}`}
               >
